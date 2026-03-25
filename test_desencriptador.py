@@ -19,7 +19,6 @@ def test_llave_incorrecta_falla():
     with pytest.raises(Exception):
         desencriptar(encriptado, "llave_incorrecta")
 
-
 def test_hex_invalido_falla():
     with pytest.raises(Exception):
         desencriptar("no_es_hex_valido", "llave")
